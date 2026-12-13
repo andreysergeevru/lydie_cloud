@@ -9,7 +9,7 @@ This page shows the basics by doing them. Tick each box as you go. When you are 
 
 ## Bring your notes in
 
-- [ ] Coming from Notion, Obsidian or another app? **Settings → Import and export** brings your pages over, with their databases, files and links.
+- [x] Coming from Notion, Obsidian or another app? **Settings → Import and export** brings your pages over, with their databases, files and links.
 
 ## Connect an AI assistant
 
